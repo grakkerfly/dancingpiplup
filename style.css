@@ -729,3 +729,17 @@ footer {
 
 .scrapbook .player-layout .now-playing .afterparty { width: max-content; max-width: none; }
 .afterparty > span { display: block; white-space: nowrap; }
+
+.player-layout .now-playing .actually-meme {
+  display: block;
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  margin: 0 0 14px;
+}
+.player-layout .now-playing .actually-caption {
+  width: 155px;
+  margin: 16px 0 0;
+  text-align: left;
+  font-size: 16px;
+}
