@@ -743,3 +743,65 @@ footer {
   text-align: left;
   font-size: 16px;
 }
+@media (max-width: 760px) {
+  .scrapbook .player-layout .now-playing {
+    justify-self: center;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+  }
+  .player-layout .now-playing .actually-meme,
+  .player-layout .now-playing #sound-button {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .player-layout .now-playing .actually-caption {
+    width: auto;
+    text-align: center;
+  }
+}
+@media (max-width: 540px) {
+  .scrapbook { justify-items: center; }
+  .intro, .site-index, .tv-section, .gif-shelf, .camera-roll,
+  .player-layout, .community-row { width: 100%; }
+  .intro, .site-index, .camera-roll, .community-row {
+    text-align: center;
+  }
+  .sticker-scatter {
+    display: flex;
+    flex-wrap: wrap;
+    width: min(100%, 260px);
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-inline: auto;
+  }
+  .gif-hoard { justify-content: center; }
+  .scrapbook .community-row .poll {
+    width: fit-content;
+    max-width: 100%;
+    justify-self: center;
+    margin: 0;
+    text-align: center;
+  }
+  .poll form {
+    width: fit-content;
+    margin-inline: auto;
+  }
+  .poll label {
+    justify-content: flex-start;
+    text-align: left;
+  }
+  .poll form > button {
+    display: block;
+    margin: 10px auto 0;
+  }
+  .scrapbook .community-row .guestbook {
+    width: min(100%, 355px);
+    justify-self: center;
+    text-align: center;
+  }
+  .guestbook label { text-align: center; }
+  .guestbook form > button { justify-self: center; }
+  .guest-note { text-align: center; }
+}
